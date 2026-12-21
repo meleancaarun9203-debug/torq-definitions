@@ -1,0 +1,25 @@
+{
+  "id": "renault-k9k",
+  "label": "Renault/Dacia/Nissan 1.5 dCi (K9K)",
+  "brands": ["RENAULT"],
+  "confidence": "community",
+  "probe": "242C",
+  "notes": "ECU Continental SID. Verificat pe Laguna 3 și Kadjar 1.5 dCi; adresele răspund și pe Megane 4 2019 (116 CP).",
+  "fields": [
+    { "did": "242C", "target": "sootG",            "expr": "u16/100",            "min": 0, "max": 100 },
+    { "did": "2542", "target": "dpKpa",            "expr": "(u16-32768)/10",     "min": -5, "max": 60 },
+    { "did": "24A9", "target": "kmSinceRegen",     "expr": "u24",                "min": 0, "max": 5000, "minBytes": 3 },
+    { "did": "2442", "target": "inletC",           "expr": "(u16-2730)/10",      "min": -40, "max": 900 },
+    { "did": "24BB", "target": "kmSinceDpfChange", "expr": "u24",                "min": 0, "max": 600000, "minBytes": 3 },
+    { "did": "2481", "target": "regenCount",       "expr": "A",                  "min": 0, "max": 255 },
+    { "did": "2485", "target": "regenFailed",      "expr": "A",                  "min": 0, "max": 255 },
+    { "did": "246D", "target": "regenActive",      "expr": "A != 0" },
+    { "did": "24A5", "target": "sootAfterRegenG",  "expr": "u16/100",            "min": 0, "max": 100 },
+    { "did": "2488", "target": "minSinceRegen",    "expr": "u16/60",             "min": 0 },
+    { "did": "24EC", "target": "oilDilutionPct",   "expr": "s32/1000000",        "min": 0, "max": 20, "minBytes": 4 },
+    { "did": "2487", "target": "lastRegenMin",     "expr": "u16/600",            "min": 0, "max": 120 },
+    { "did": "2056", "target": "regenMode",        "expr": "A & 15" },
+    { "did": "2055", "target": "regenMode",        "expr": "A",                  "min": 1, "max": 8 },
+    { "did": "2055", "target": "regenActive",      "expr": "A == 2 || A == 3",   "combine": "or" }
+  ]
+}
