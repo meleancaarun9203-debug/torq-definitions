@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T19:37Z",
+  "generated": "2026-12-22T21:37Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 39,
-    "versionName": "1.2.17-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.17-test.apk",
-    "notes": "Pagină nouă Stare cutie de viteze, erori afișate corect (fără coduri false), scanare rapidă separată, ștergere cu progres, pagina principală pe grupe.",
+    "versionCode": 40,
+    "versionName": "1.2.18-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.18-test.apk",
+    "notes": "Important la VW/Audi/Skoda/Seat: numerele injectoarelor 2, 3 și 4 erau încurcate, acum sunt corecte. Nou: pagina DPF refăcută, cu ultima regenerare; AdBlue în litri și km rămași (în testare).",
     "critical": false
   }
 }
