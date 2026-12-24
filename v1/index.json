@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T21:37Z",
+  "generated": "2026-12-24T15:33Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
-      "sha256": "94057f2b6bb508bfdcf95d789d99182feb51aab15b64bee74c2ddf5d035958f4",
-      "version": 1
+      "sha256": "a41d80d6c507139b812df0f7ebe60249c4251113b98fd9925913547ce0d5311d",
+      "version": 2
     }
   ],
   "app": {
-    "versionCode": 40,
-    "versionName": "1.2.18-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.18-test.apk",
-    "notes": "Important la VW/Audi/Skoda/Seat: numerele injectoarelor 2, 3 și 4 erau încurcate, acum sunt corecte. Nou: pagina DPF refăcută, cu ultima regenerare; AdBlue în litri și km rămași (în testare).",
-    "critical": false
+    "versionCode": 43,
+    "versionName": "1.2.21-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.21-test.apk",
+    "notes": "Important: versiunea veche se oprește pe 31 decembrie. Nou: legătură mai sigură cu adaptorul, pagini DPF și cutie cu mai multe stiluri, test baterie și alternator, mai multe date la BMW, Renault, Hyundai și Kia (unele în testare). Ștergerea erorilor cere acum motorul oprit.",
+    "critical": true
   }
 }
