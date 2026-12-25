@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T15:33Z",
+  "generated": "2026-12-25T00:24Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 43,
-    "versionName": "1.2.21-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.21-test.apk",
-    "notes": "Important: versiunea veche se oprește pe 31 decembrie. Nou: legătură mai sigură cu adaptorul, pagini DPF și cutie cu mai multe stiluri, test baterie și alternator, mai multe date la BMW, Renault, Hyundai și Kia (unele în testare). Ștergerea erorilor cere acum motorul oprit.",
+    "versionCode": 44,
+    "versionName": "1.2.22-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.22-test.apk",
+    "notes": "Important pentru siguranță: la scanarea completă apare un avertisment mare să nu circuli cu mașina, iar scanarea se oprește dacă mașina pleacă. Ștergerea erorilor verifică mai atent că motorul e oprit. Citirea erorilor, datele live, DPF și kilometrajul sunt corectate, iar pagina Acasă are carduri noi.",
     "critical": true
   }
 }
