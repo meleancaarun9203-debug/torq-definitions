@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T00:24Z",
+  "generated": "2026-12-25T15:39Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 44,
-    "versionName": "1.2.22-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.22-test.apk",
-    "notes": "Important pentru siguranță: la scanarea completă apare un avertisment mare să nu circuli cu mașina, iar scanarea se oprește dacă mașina pleacă. Ștergerea erorilor verifică mai atent că motorul e oprit. Citirea erorilor, datele live, DPF și kilometrajul sunt corectate, iar pagina Acasă are carduri noi.",
-    "critical": true
+    "versionCode": 45,
+    "versionName": "1.2.23-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.23-test.apk",
+    "notes": "Golf 6, Leon 2, Octavia 2 cu 1.6 TDI: filtrul de particule e recunoscut singur, cu km și motorină de la regenerare. Cenușa era calculată greșit la aceste motoare, acum e „în testare”. BMW X1: pagină pentru cutia Aisin. BMW diesel F și G: DPF în testare, nu merge încă pe toate. Reparații la AdBlue și la cercetare.",
+    "critical": false
   }
 }
