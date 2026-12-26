@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T15:39Z",
+  "generated": "2026-12-26T15:32Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 45,
-    "versionName": "1.2.23-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.23-test.apk",
-    "notes": "Golf 6, Leon 2, Octavia 2 cu 1.6 TDI: filtrul de particule e recunoscut singur, cu km și motorină de la regenerare. Cenușa era calculată greșit la aceste motoare, acum e „în testare”. BMW X1: pagină pentru cutia Aisin. BMW diesel F și G: DPF în testare, nu merge încă pe toate. Reparații la AdBlue și la cercetare.",
+    "versionCode": 47,
+    "versionName": "1.2.25-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.25-test.apk",
+    "notes": "Mașină nouă pe pagina Acasă, cu două stiluri la alegere. Motorul se recunoaște automat, nu mai trebuie ales din listă. Card nou „Ce merge la mașina ta” și avertizare dacă marca aleasă nu se potrivește. Diesel & Cutie se actualizează singură. VW, Audi, Seat, Skoda: presiunea filtrului și injectoarele la unele motoare, în testare. BMW diesel: datele filtrului nu merg încă pe toate mașinile, lucrăm la ele.",
     "critical": false
   }
 }
