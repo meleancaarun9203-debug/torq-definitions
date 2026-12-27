@@ -16,3 +16,10 @@ python3 tools/sign.py <cheia-privată.pem> --app 39 1.2.17-test https://... "Ce 
 ```
 
 Cheia privată NU se pune niciodată în acest repository.
+
+## Surse de date folosite în aplicație
+
+- OBDb (https://github.com/OBDb) – adrese și formule VW / Audi, Peugeot / Citroën, Volvo și valori standard, licență CC BY-SA 4.0. Datele au fost selectate și adaptate.
+- mgu-apps – tabelul de adrese pentru motoarele diesel BMW, licență MIT.
+
+Celelalte surse sunt trecute în aplicație, în Setări, la informațiile legale.

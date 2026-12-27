@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T15:32Z",
+  "generated": "2026-12-27T10:34Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 47,
-    "versionName": "1.2.25-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.25-test.apk",
-    "notes": "Mașină nouă pe pagina Acasă, cu două stiluri la alegere. Motorul se recunoaște automat, nu mai trebuie ales din listă. Card nou „Ce merge la mașina ta” și avertizare dacă marca aleasă nu se potrivește. Diesel & Cutie se actualizează singură. VW, Audi, Seat, Skoda: presiunea filtrului și injectoarele la unele motoare, în testare. BMW diesel: datele filtrului nu merg încă pe toate mașinile, lucrăm la ele.",
+    "versionCode": 50,
+    "versionName": "1.2.28-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.28-test.apk",
+    "notes": "BMW și Mini diesel (seriile F, motor N47 / N57): filtrul, datele live și injectoarele apar în paginile obișnuite. Bifează „BMW / Mini diesel” în Adaptor înainte de conectare. Diesel sau benzină se recunoaște mai sigur. Pagini mai simple: marca și motorul se recunosc singure, motorul se poate schimba din Setări. În testare: cutia automată și kilometrajul la Peugeot / Citroën, regenerarea la Opel, Volvo din 2018, date standard de baterie la electrice. Verificări de siguranță în plus.",
     "critical": false
   }
 }
