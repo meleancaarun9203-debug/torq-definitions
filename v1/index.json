@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-27T10:34Z",
+  "generated": "2026-12-28T11:43Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 50,
-    "versionName": "1.2.28-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.28-test.apk",
-    "notes": "BMW și Mini diesel (seriile F, motor N47 / N57): filtrul, datele live și injectoarele apar în paginile obișnuite. Bifează „BMW / Mini diesel” în Adaptor înainte de conectare. Diesel sau benzină se recunoaște mai sigur. Pagini mai simple: marca și motorul se recunosc singure, motorul se poate schimba din Setări. În testare: cutia automată și kilometrajul la Peugeot / Citroën, regenerarea la Opel, Volvo din 2018, date standard de baterie la electrice. Verificări de siguranță în plus.",
+    "versionCode": 52,
+    "versionName": "1.2.30-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.30-test.apk",
+    "notes": "Ford: regenerarea se vede mai devreme, iar injectoarele rămân pe ecran după ce pleci. BMW: bifa nu mai dispare când conectezi altă mașină, iar filtrul își revine singur. Electrice: bateria se citește doar pe loc, cu protecții în plus. În testare: bateria la hibridele Toyota și Lexus (încărcare, celule, temperaturi), Dacia Spring, filtrul și cutia la Mercedes 2.1 CDI (OM651). Aplicația recunoaște mai bine calculatorul motorului.",
     "critical": false
   }
 }
