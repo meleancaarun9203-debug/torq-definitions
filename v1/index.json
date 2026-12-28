@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T11:43Z",
+  "generated": "2026-12-28T13:28Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 52,
-    "versionName": "1.2.30-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.30-test.apk",
-    "notes": "Ford: regenerarea se vede mai devreme, iar injectoarele rămân pe ecran după ce pleci. BMW: bifa nu mai dispare când conectezi altă mașină, iar filtrul își revine singur. Electrice: bateria se citește doar pe loc, cu protecții în plus. În testare: bateria la hibridele Toyota și Lexus (încărcare, celule, temperaturi), Dacia Spring, filtrul și cutia la Mercedes 2.1 CDI (OM651). Aplicația recunoaște mai bine calculatorul motorului.",
+    "versionCode": 53,
+    "versionName": "1.2.31-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.31-test.apk",
+    "notes": "Reparat: aplicația nu se mai închide la „Stare cutie de viteze”. Mesaj clar la filtru pentru motoarele HDi mai vechi. Cercetarea se oprește singură când nu are ce găsi.",
     "critical": false
   }
 }
