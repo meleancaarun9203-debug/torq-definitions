@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T13:28Z",
+  "generated": "2026-12-28T14:37Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 53,
-    "versionName": "1.2.31-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.31-test.apk",
-    "notes": "Reparat: aplicația nu se mai închide la „Stare cutie de viteze”. Mesaj clar la filtru pentru motoarele HDi mai vechi. Cercetarea se oprește singură când nu are ce găsi.",
+    "versionCode": 54,
+    "versionName": "1.2.32-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.32-test.apk",
+    "notes": "În testare: filtrul, nivelul Eolys și cutia robotizată la Peugeot / Citroën HDi mai vechi; cutia Audi Multitronic. VW / Audi: motorina arsă de la regenerare și uleiul de motor. Jurnalul se trimite acum ca fișier.",
     "critical": false
   }
 }
