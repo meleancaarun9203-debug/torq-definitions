@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T14:37Z",
+  "generated": "2026-12-29T09:18Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 54,
-    "versionName": "1.2.32-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.32-test.apk",
-    "notes": "În testare: filtrul, nivelul Eolys și cutia robotizată la Peugeot / Citroën HDi mai vechi; cutia Audi Multitronic. VW / Audi: motorina arsă de la regenerare și uleiul de motor. Jurnalul se trimite acum ca fișier.",
+    "versionCode": 56,
+    "versionName": "1.2.34-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.34-test.apk",
+    "notes": "În testare: Dacia și Renault noi – module, filtru la benzină, benzină + GPL. VW ID – sănătatea bateriei, celule, încărcător. Hyundai / Kia – mai multe module și date de motor. Audi Multitronic – mai multe date. BMW – funinginea în grame.",
     "critical": false
   }
 }
