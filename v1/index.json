@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T09:18Z",
+  "generated": "2026-12-29T15:12Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 56,
-    "versionName": "1.2.34-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.34-test.apk",
-    "notes": "În testare: Dacia și Renault noi – module, filtru la benzină, benzină + GPL. VW ID – sănătatea bateriei, celule, încărcător. Hyundai / Kia – mai multe module și date de motor. Audi Multitronic – mai multe date. BMW – funinginea în grame.",
+    "versionCode": 57,
+    "versionName": "1.2.35-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.35-test.apk",
+    "notes": "Scanare: motorul apare acum și la BMW. În testare: Toyota / Lexus noi – motor, hibrid și baterie; Peugeot / Citroën HDi vechi – filtru și cutie robotizată; Dacia și Renault noi – scanare mai sigură și date noi.",
     "critical": false
   }
 }
