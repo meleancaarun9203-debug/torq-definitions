@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T15:12Z",
+  "generated": "2026-12-30T15:37Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 57,
-    "versionName": "1.2.35-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.35-test.apk",
-    "notes": "Scanare: motorul apare acum și la BMW. În testare: Toyota / Lexus noi – motor, hibrid și baterie; Peugeot / Citroën HDi vechi – filtru și cutie robotizată; Dacia și Renault noi – scanare mai sigură și date noi.",
+    "versionCode": 60,
+    "versionName": "1.2.38-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.38-test.apk",
+    "notes": "Regenerare: „Gata” apare doar după ce filtrul s-a răcit. Umplere: fără 0 % fals când filtrul are funingine. Audi S tronic 7 trepte (DL382): maneta, presiuni, temperaturi și adaptări, în testare. Nissan Leaf: bateria, scanarea erorilor cu mașina parcată. Peugeot / Citroën: cutia pilotată se citește mai bine. Pagină nouă: verificarea codărilor, doar citire. Kia și Hyundai mai vechi: diesel recunoscut mai bine. Toyota hibrid: cercetarea găsește și modelele mai vechi.",
     "critical": false
   }
 }
