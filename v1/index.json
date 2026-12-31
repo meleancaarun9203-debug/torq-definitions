@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T22:29Z",
+  "generated": "2026-12-31T07:24Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 62,
-    "versionName": "1.2.40-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.40-test.apk",
-    "notes": "Pagină nouă Sport: presiune turbo, putere și cuplu estimate, G-Force, pe orizontală și pe verticală. Vehicule electrice: cinci pagini animate (baterie, celule, temperaturi, sănătate, încărcare) și o mașină electrică demo. Regenerare: prinsă și la mașinile care spun „nu”, durata fără răcire. Audi S tronic 7 trepte (DL382): treapta corectă și patinarea, în testare. Peugeot 3008 1.5 BlueHDi: km de la regenerare. Filtru și cutie: explicații pentru fiecare valoare.",
+    "versionCode": 63,
+    "versionName": "1.2.41-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.41-test.apk",
+    "notes": "Pagină nouă pentru mașini hibride, cu fluxul energiei, bateria și celulele, și o mașină demo hibrid. Diesel recunoscut și cu motorul oprit la Renault, Dacia și Kia. Reparații la Audi și Peugeot.",
     "critical": false
   }
 }
