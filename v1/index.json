@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T08:32Z",
+  "generated": "2026-12-31T10:15Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 64,
-    "versionName": "1.2.42-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.42-test.apk",
-    "notes": "Pagina Sport: valorile nu mai clipesc, titlul și unitatea rămân fixe. Boost în bar și la mașinile care nu dau presiunea atmosferică: deschide Sport cu contactul pus și motorul oprit, așteaptă 10 secunde, apoi pornește. Din 1.2.41: pagină pentru mașini hibride (în testare) și mașină demo hibrid.",
+    "versionCode": 65,
+    "versionName": "1.2.43-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.43-test.apk",
+    "notes": "Baterie nouă în testare: BYD (toate modelele) și Changan Deepal S05: încărcare, tensiune, temperaturi, celula minimă și maximă. La BYD accesul depinde de model și de versiunea de soft a mașinii. Aplicația ține minte modelul ales pentru fiecare mașină.",
     "critical": false
   }
 }
