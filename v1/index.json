@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T10:15Z",
+  "generated": "2027-01-01T14:34Z",
   "defs": [
     {
       "file": "defs/renault-k9k.json",
@@ -9,10 +9,10 @@
     }
   ],
   "app": {
-    "versionCode": 65,
-    "versionName": "1.2.43-test",
-    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.43-test.apk",
-    "notes": "Baterie nouă în testare: BYD (toate modelele) și Changan Deepal S05: încărcare, tensiune, temperaturi, celula minimă și maximă. La BYD accesul depinde de model și de versiunea de soft a mașinii. Aplicația ține minte modelul ales pentru fiecare mașină.",
+    "versionCode": 69,
+    "versionName": "1.2.46-test",
+    "url": "https://github.com/meleancaarun9203-debug/torq-definitions/raw/main/apk/TorqDiag-1.2.46-test.apk",
+    "notes": "Scanare mai sigură: dacă viteza nu se poate citi, te întreabă „Mașina e parcată?” DA / NU. Ștergerea erorilor merge de la 11,5 V, cu motorul oprit. Buton nou „Scanare extinsă” (în testare). Live în mers la Deepal S05 (în testare). Pagină nouă de ghiduri în Adaptări. Mașină nouă, animată, pe Acasă.",
     "critical": false
   }
 }
